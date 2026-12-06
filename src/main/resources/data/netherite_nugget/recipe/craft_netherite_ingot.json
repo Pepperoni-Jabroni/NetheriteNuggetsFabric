@@ -1,17 +1,16 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "pattern": [
     "111",
     "111",
     "111"
   ],
   "key": {
-    "1": {
-      "item": "netherite_nugget:netherite_nugget"
-    }
+    "1": "netherite_nugget:netherite_nugget"
   },
   "result": {
-    "item": "minecraft:netherite_ingot",
+    "id": "minecraft:netherite_ingot",
     "count": 1
   }
 }
